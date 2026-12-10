@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming City | Tecnología y Gaming</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1>Gaming City</h1>
+
+            <div class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#armador">Armá tu PC</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div>
+                <h2>La tecnología que necesitás, en un solo lugar.</h2>
+                <p>Encontrá soluciones, componentes y armá la PC que siempre quisiste.</p>
+                <a href="#armador" class="boton">Armá tu PC</a>
+            </div>
+
+            <div class="control">
+                🎮
+            </div>
+        </section>
+
+        <section class="servicios" id="servicios">
+            <h2>Nuestros servicios</h2>
+
+            <div class="contenedor-tarjetas">
+                <div class="tarjeta">
+                    <h3>Servicio técnico</h3>
+                    <p>Diagnóstico y reparación de computadoras.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Armado de PC</h3>
+                    <p>Configuraciones adaptadas a cada necesidad.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Compatibilidad</h3>
+                    <p>Comprobá qué componentes funcionan juntos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="armador" id="armador">
+            <h2>Armá tu próxima PC</h2>
+            <p>Elegí tus componentes y prepará tu configuración.</p>
+
+            <div id="app-armador"></div>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <h2>Gaming City</h2>
+        <p>Tu próximo nivel comienza acá.</p>
+    </footer>
+
+    <!-- Ventana de servicios -->
+    <div id="ventana-servicio" class="modal">
+        <div class="modal-contenido">
+            <button id="cerrar-servicio" class="cerrar-modal">×</button>
+            <h2 id="titulo-servicio"></h2>
+            <p id="descripcion-servicio"></p>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='servicio.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/armador.js') }}"></script>
+
+</body>
+</html>
